@@ -1,0 +1,43 @@
+DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlowUp Cosmetics - Radiant Lipstick Ad</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f9f9f9; }
+        header { background-color: #ff69b4; color: white; text-align: center; padding: 50px 20px; }
+        .product { max-width: 800px; margin: 20px auto; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        .product img { width: 100%; max-width: 400px; display: block; margin: 0 auto; }
+        .cta { text-align: center; margin-top: 20px; }
+        .cta button { background-color: #ff69b4; color: white; border: none; padding: 10px 20px; font-size: 18px; cursor: pointer; }
+        .cta button:hover { background-color: #ff1493; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Discover GlowUp Radiant Lipstick</h1>
+        <p>Unlock your inner glow with our long-lasting, hydrating formula in stunning shades!</p>
+    </header>
+    
+    <section class="product">
+        <img src="https://via.placeholder.com/400x300?text=Lipstick+Image" alt="GlowUp Radiant Lipstick">
+        <h2>Why Choose GlowUp?</h2>
+        <ul>
+            <li>Intense color payoff that lasts up to 8 hours</li>
+            <li>Enriched with vitamin E for soft, nourished lips</li>
+            <li>Available in 10 vibrant shades</li>
+            <li>Cruelty-free and vegan</li>
+        </ul>
+        <p>Transform your look with just one swipe. Perfect for everyday wear or special occasions.</p>
+        
+        <div class="cta">
+            <button onclick="alert('Redirecting to purchase page...')">Shop Now - $19.99</button>
+        </div>
+    </section>
+    
+    <footer style="text-align: center; padding: 20px; background-color: #333; color: white;">
+        <p>&copy; 2023 GlowUp Cosmetics. All rights reserved.</p>
+    </footer>
+</body>
+</html>
